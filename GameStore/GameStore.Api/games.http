@@ -1,0 +1,34 @@
+GET http://localhost:5004/games
+
+###
+GET http://localhost:5004/games/1
+
+###
+POST http://localhost:5004/games
+Content-Type: application/json
+
+{
+    "name": "Street Fighter II",
+    "genreId": 1,
+    "price": 9.99,
+    "releaseDate": "2023-09-09"
+}
+
+
+###
+PUT http://localhost:5004/games/1
+Content-Type: application/json
+
+{
+    "name": "Super Mario Turbo",
+    "genreId": 1,
+    "price": 9.99,
+    "releaseDate": "2023-10-20"
+}
+
+###
+DELETE  http://localhost:5004/games/2
+
+
+###
+GET  http://localhost:5004/genres

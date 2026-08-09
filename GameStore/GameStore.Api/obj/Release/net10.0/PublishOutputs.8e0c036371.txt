@@ -1,0 +1,7 @@
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/GameStore.Api
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/appsettings.Development.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/appsettings.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/GameStore.Api.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/GameStore.Api.deps.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/GameStore.Api.runtimeconfig.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET Projects/GameStore/GameStore.Api/GameStore.Api/bin/Release/net10.0/publish/GameStore.Api.pdb

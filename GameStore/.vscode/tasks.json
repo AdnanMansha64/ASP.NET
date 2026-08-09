@@ -1,0 +1,41 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "../../../../Library/Application Support/Code/User/workspaceStorage/f75c95e176d991bcb0aa599de5113ec1/ms-dotnettools.csdevkit/GameStore.sln",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary;ForceNoAlign"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "publish",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "publish",
+                "../../../../Library/Application Support/Code/User/workspaceStorage/f75c95e176d991bcb0aa599de5113ec1/ms-dotnettools.csdevkit/GameStore.sln",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary;ForceNoAlign"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "watch",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "watch",
+                "run",
+                "--project",
+                "../../../../Library/Application Support/Code/User/workspaceStorage/f75c95e176d991bcb0aa599de5113ec1/ms-dotnettools.csdevkit/GameStore.sln"
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}
