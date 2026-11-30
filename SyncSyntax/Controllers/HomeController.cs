@@ -4,6 +4,8 @@ using SyncSyntax.Models;
 
 namespace SyncSyntax.Controllers;
 
+
+// Added comment for testing
 public class HomeController : Controller
 {
     private readonly ILogger<HomeController> _logger;
